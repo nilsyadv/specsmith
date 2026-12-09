@@ -1,0 +1,16 @@
+{
+  "name": "specsmith",
+  "version": "0.3.1",
+  "description": "Language-agnostic engineering standards plus gated pipelines: planning (requirements intake, folder structure, technical design, architect review), development (standards, tests first, milestone gates, quality scorecard) and a testing phase.",
+  "keywords": [
+    "architecture",
+    "code-review",
+    "development",
+    "planning",
+    "quality",
+    "security",
+    "standards",
+    "tdd",
+    "testing"
+  ]
+}

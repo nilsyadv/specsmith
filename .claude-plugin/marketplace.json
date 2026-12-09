@@ -1,0 +1,16 @@
+{
+  "name": "specsmith-marketplace",
+  "owner": {
+    "name": "specsmith"
+  },
+  "plugins": [
+    {
+      "name": "specsmith",
+      "source": "./",
+      "description": "Engineering standards + gated planning pipeline (requirements, folder structure, technical design, architect review)."
+    }
+  ],
+  "metadata": {
+    "description": "Engineering standards and a gated planning pipeline for Claude Code."
+  }
+}
